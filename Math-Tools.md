@@ -1,4 +1,4 @@
-* # Complete list of math tools:
+# Complete list of math tools:
 
 * **Convert Binary to Octal**
 * **Convert Binary to Decimal**
