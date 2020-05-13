@@ -1,4 +1,4 @@
-* # Complete list of text tools:
+# Complete list of text tools:
 
 * **Lowercase Text**
 * **Uppercase Text**
