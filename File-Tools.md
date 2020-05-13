@@ -1,4 +1,4 @@
-* # Complete list of file tools:
+# Complete list of file tools:
 
 * **Convert JPG to PNG**
 * **Convert PNG to JPG**
