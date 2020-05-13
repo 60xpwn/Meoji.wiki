@@ -1,6 +1,6 @@
 # Complete list of web tools:
 
-* ** URL Encode**
+* **URL Encode**
 * **URL Decode**
 * **URL Parse**
 * **HTML Escape**
